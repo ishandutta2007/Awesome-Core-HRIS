@@ -50,33 +50,33 @@ The global **Core HRIS / HR software market** is estimated at **$14.3B–$18.2B*
 
 ## 🛠️ Open-Source Core HRIS & HRMS Projects
 
-*(Sorted by GitHub stars, descending)*
+*(Sorted by GitHub_Stars, descending)*
 
-- **[Odoo HR](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo HR](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   **Complete modular ERP suite with full HR capabilities.** **LGPL-3.0**, Python/PostgreSQL/JavaScript. Recruitment pipeline, employee directory, leaves, expenses, and appraisal workflows with tight integration to Odoo Accounting, Project, and CRM. Community edition lacks payroll and some advanced HR features (available in Odoo Enterprise).
 
-- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   **The most complete open-source HR and payroll platform with ERPNext integration.** **GPL-3.0**, Python/Frappe Framework. 100% open-source with no feature gates—includes employee lifecycle, onboarding, leave, attendance, expense claims, performance management, automated payroll, and a mobile app.
 
-- **[Ever Gauzy](https://github.com/ever-co/ever-gauzy)** [![GitHub stars](https://img.shields.io/github/stars/ever-co/ever-gauzy?style=social&color=white)](https://github.com/ever-co/ever-gauzy/stargazers)  
+- **[Ever Gauzy](https://github.com/ever-co/ever-gauzy)** [![GitHub_Stars](https://img.shields.io/github/stars/ever-co/ever-gauzy?style=social&color=white)](https://github.com/ever-co/ever-gauzy/stargazers)  
   **Full-spectrum open-source business management platform.** **AGPL-3.0**, TypeScript/NestJS/Angular. Unifies HR, ATS applicant tracking, employee contracts, time tracking, and project budgeting in a modern self-hosted suite.
 
-- **[Horilla HRMS](https://github.com/horilla/horilla-hr)** [![GitHub stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
+- **[Horilla HRMS](https://github.com/horilla/horilla-hr)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
   **Genuinely free standalone open-source HRMS.** **LGPL-2.1**, Python/Django/PostgreSQL/SQLite. End-to-end recruitment, biometric attendance, salary rules, leave tracking, and asset management with Docker deployment and no paid feature gates.
 
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   **Battle-tested, globally recognized open-source HR platform.** **GPL-2.0**, PHP/Symfony/MySQL. Core employee records, time tracking, leave administration, and reporting in the free Starter edition (advanced modules in paid tiers).
 
-- **[IceHrm](https://github.com/gamonoid/icehrm)** [![GitHub stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers)  
+- **[IceHrm](https://github.com/gamonoid/icehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers)  
   **Lightweight and straightforward self-hosted HR tool.** **Apache-2.0**, PHP/JavaScript/MySQL. Employee directory, time card attendance, document management, and basic payroll for small teams.
 
-- **[MintHCM](https://github.com/MintHCM/MintHCM)** [![GitHub stars](https://img.shields.io/github/stars/MintHCM/MintHCM?style=social&color=white)](https://github.com/MintHCM/MintHCM/stargazers)  
+- **[MintHCM](https://github.com/MintHCM/MintHCM)** [![GitHub_Stars](https://img.shields.io/github/stars/MintHCM/MintHCM?style=social&color=white)](https://github.com/MintHCM/MintHCM/stargazers)  
   **Open-source Human Capital Management system.** **GPL-3.0**, PHP/Angular. Covers recruitment, onboarding, employee records, time tracking, and analytics with a customizable modular architecture.
 
-- **[Urlaubsverwaltung](https://github.com/urlaubsverwaltung/urlaubsverwaltung)** [![GitHub stars](https://img.shields.io/github/stars/urlaubsverwaltung/urlaubsverwaltung?style=social&color=white)](https://github.com/urlaubsverwaltung/urlaubsverwaltung/stargazers)  
+- **[Urlaubsverwaltung](https://github.com/urlaubsverwaltung/urlaubsverwaltung)** [![GitHub_Stars](https://img.shields.io/github/stars/urlaubsverwaltung/urlaubsverwaltung?style=social&color=white)](https://github.com/urlaubsverwaltung/urlaubsverwaltung/stargazers)  
   **Specialized self-hosted leave and absence management.** **Apache-2.0**, Java/Spring Boot. Handles vacation allowances, sick leave documentation, and overtime tracking alongside a core HRIS.
 
-- **[Sentrifugo](https://github.com/sentrifugo/sentrifugo)** [![GitHub stars](https://img.shields.io/github/stars/sentrifugo/sentrifugo?style=social&color=white)](https://github.com/sentrifugo/sentrifugo/stargazers)  
+- **[Sentrifugo](https://github.com/sentrifugo/sentrifugo)** [![GitHub_Stars](https://img.shields.io/github/stars/sentrifugo/sentrifugo?style=social&color=white)](https://github.com/sentrifugo/sentrifugo/stargazers)  
   **Feature-rich free HRMS with deep configurability.** **GPL-3.0**, PHP/Zend Framework/MySQL. Appraisal management, candidate background checks, exit interviews, time off, and leave policies with no paid tiers.
 
 ## 🤝 How to Contribute
