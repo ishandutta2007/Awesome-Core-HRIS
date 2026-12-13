@@ -22,26 +22,15 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 
 ## SaaS/Hosted Platforms
 
-- **[BambooHR](https://www.bamboohr.com/)**  
-  **The SMB standard for core HR with transparent pricing.** **Core: $10/employee/month** includes employee records, custom reports, workflows, time-off management, and hiring/onboarding [citation:3][citation:14]. **Pro: $17** adds performance reviews and recognition; **Elite: $25** adds compensation management and salary benchmarking [citation:3]. **Volume discounts applied automatically**; 15% nonprofit discount [citation:3]. Best for small to mid-sized companies wanting a proven, easy-to-use core HR foundation.
-
-- **[HiBob](https://www.hibob.com/)**  
-  **Modern HR platform built for growing companies.** **Core includes the Bob AI Companion, employee database, document management, time off, lifecycle workflows, integrations, analytics, and mobile app** [citation:4]. **Pricing is customized based on company size, needs, and modules selected**—typically per-employee with modular add-ons [citation:4]. Best for scaling organizations wanting a modern, modular HRIS with AI assistance built in.
-
-- **[Rippling](https://www.rippling.com/)**  
-  **Unified HR, IT, and Finance platform.** **Starting at $8 per month per user** [citation:5]. Unlike standalone HRIS tools, Rippling manages HR, payroll, benefits, devices, apps, and more in one platform. Best for companies wanting to consolidate HR and IT administration under a single system.
-
-- **[Deel HR](https://www.deel.com/)**  
-  **Global-first HRIS built for distributed workforces.** **Deel HR Core: $5 per employee per month** includes worker profiles, org chart, roles, time off, time attendance, job architecture, and global compliance [citation:10]. **Advanced: $19** adds performance reviews, goals, and LMS; **Elite: $29** adds compensation cycles and headcount planning [citation:10]. **No setup fees** [citation:10]. Best for companies with global teams wanting affordable core HR with optional performance and payroll modules.
-
-- **[Personio](https://www.personio.com/)**  
-  **European HRIS for SMBs with transparent entry pricing.** **HR plans start at €7.60 per employee/month** for companies with 50+ employees; **for up to 49 employees, HR + Payroll starts at €14 per employee/month** [citation:8]. **Payroll: €5 per employee/month** as an add-on [citation:8]. **12-month minimum term**; one-time setup fee applies [citation:8]. Best for European companies wanting a localized HRIS with payroll integration.
-
-- **[Namely](https://www.namely.com/)**  
-  **HR and payroll platform with a published entry point.** **Namely Now: from $9 per employee/month** covers payroll and HR [citation:9]. **Plus, Plus People, and Complete tiers are quoted** and add recruiting, performance, benefits, and managed services [citation:9]. **Implementation fees $5K–$25K** reported by buyers [citation:9]. Best for mid-market companies wanting an integrated HR and payroll platform with flexible contract terms.
-
-- **[Workday HCM](https://www.workday.com/)**  
-  **Enterprise HCM standard for large organizations.** **Pricing is quote-only**, based on employee count (FTEs), modules, and contract term [citation:7]. **Implementation costs often equal or exceed first-year subscription** (1–2× annual) [citation:7]. **Multi-year terms (typically 3 years) unlock lower per-employee rates** [citation:7]. Best for enterprises (1,000+ employees) needing comprehensive HCM with deep configurability and scale.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Workday HCM](https://www.workday.com/)** | Enterprise HCM standard for large organizations (1,000+ employees) with deep configurability. | ~$14–$28/employee/month (est. core HCM; ~$50K+/year minimum, plus 1–2× annual implementation). | No free tier or self-serve trial; guided enterprise sales demo only. | ~$40B–$45B market cap ($9.55B FY26 revenue) |
+| **[Deel HR](https://www.deel.com/)** | Global-first HRIS built for distributed workforces with optional performance and payroll modules. | Deel HR Core: $5/employee/month (Advanced $19, Elite $29; Contractors $49/mo; EOR $599/mo). | Free-forever Core HRIS tier for basic workforce records, org charts, and time-off; no self-serve trial for paid EOR/Payroll. | $17.3B valuation ($1B+ ARR) |
+| **[Rippling](https://www.rippling.com/)** | Unified HR, IT, and Finance platform managing payroll, benefits, devices, and apps. | Starting at $8/user/month (modular add-ons priced separately). | No general self-serve trial; VC-backed US startups get 6 months free on select core modules (14-day trials on select add-ons). | $16.8B–$17B valuation ($1B+ ARR) |
+| **[Personio](https://www.personio.com/)** | European HRIS for SMBs with localized payroll integration. | €7.60/employee/month (50+ employees; €14/employee/month for up to 49 employees incl. Payroll; 12-mo min + setup fee). | 14-day free trial (no credit card; capped at 50 survey participants, 3 e-signatures, 5MB/employee storage, no outbound recruiting emails). | $8.5B valuation (~$350M–$435M est. ARR) |
+| **[HiBob](https://www.hibob.com/)** | Modern, modular HR platform with Bob AI Companion for scaling mid-market organizations. | ~$6–$12/employee/month (est. basic Core; $16–$25/employee/month typical; 10–20% implementation fee). | No free tier or self-serve free trial; guided platform demo only. | ~$3.2B valuation (~$400M est. ARR) |
+| **[BambooHR](https://www.bamboohr.com/)** | SMB standard for core HR, employee records, workflows, time-off, and onboarding. | Core: $10/employee/month (Pro $17, Elite $25; ~$250/month flat floor for ≤25 employees). | 7-day free trial (no credit card, pre-loaded demo data, auto-expires; no permanent free tier). | ~$350M–$590M+ est. ARR (private, PE-backed) |
+| **[Namely](https://www.namely.com/)** | Mid-market HR and payroll platform (50–1,000 employees) with flexible contract tiers. | Namely Now: from $9/employee/month ($19–$26+ typical; ~$10K/yr min spend, 10–25% implementation fee). | No free tier or self-serve free trial; scheduled sales demo only. | ~$35M–$40M+ est. ARR pre-merger (acquired by Vensure/PrismHR) |
 
 ## Open-Source GitHub Projects
 
