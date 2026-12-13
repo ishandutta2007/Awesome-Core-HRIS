@@ -1,26 +1,42 @@
-# Awesome-Core-HRIS
+![Awesome Core HRIS Banner](assets/banner.svg)
 
-## Top Core HRIS Ecosystem
+# 🚀 Awesome-Core-HRIS
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Employee System of Record, Core HR Administration & Self-Hosted HR Platforms*  
-**Last updated: March 2026**
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Core-HRIS/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Core HRIS (Human Resources Information System)**. These tools serve as the authoritative system of record for employee data—covering everything from basic employee directories and org charts to full HR administration platforms that feed payroll, benefits, and talent management downstream.
+## 🌐 Top Core HRIS Ecosystem: SaaS & Open-Source HRMS Platforms
 
-**Examples** include BambooHR, HiBob, Rippling, Deel HR, Personio, and Frappe HR (the category leaders).
+**Curated List of Core HRIS SaaS Products & Open-Source GitHub Projects**  
+*Focused on Employee System of Record, Core HR Administration, Self-Hosted HRMS & Workforce Management*  
+**Last updated: December 2026**
 
-**Open-source emphasis**: This section highlights every major active project for self-hosted core HR, open-source employee data management, and community-driven HR administration—ideal for organizations seeking data sovereignty and avoiding per-employee SaaS fees that compound across headcount. The open-source landscape is genuinely mature: **Frappe HR** provides a modern, 100% open-source HR and payroll powerhouse with ERPNext integration [citation:2], **Horilla HRMS** offers a genuinely free, standalone modern HRMS with biometric attendance and salary rules [citation:2], and **Odoo HR** delivers a complete modular ERP suite with recruitment, leaves, and appraisals [citation:2].
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Core HRIS (Human Resources Information System)** and **HRMS (Human Resource Management System)**. These tools serve as the authoritative system of record for employee data—covering employee directories, org charts, onboarding, time-off tracking, and HR administration that feed payroll, benefits, and talent management downstream.
 
-Contributions welcome! Open an PR to add/update entries. Keep descriptions factual and link to official sites.
+**Examples** include Workday HCM, Deel HR, Rippling, Personio, HiBob, BambooHR, and Frappe HR.
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-products)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+**Open-source emphasis**: This list highlights active open-source projects for self-hosted core HR, employee data management, and community-driven HR administration—ideal for organizations seeking data sovereignty and avoiding per-employee SaaS fees that compound across headcount.
 
-## SaaS/Hosted Platforms
+💡 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Core HRIS Platforms](#️-saas--hosted-core-hris-platforms)
+- [🛠️ Open-Source Core HRIS & HRMS Projects](#️-open-source-core-hris--hrms-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
+
+## 📊 Sector Overview & Market Dynamics
+
+The global **Core HRIS / HR software market** is estimated at **$14.3B–$18.2B** in 2026 (within a broader $20.5B–$23.7B HCM market), growing at ~8%–9% CAGR. Market structure is **moderately concentrated** at the enterprise tier—where incumbents like Workday, Oracle, SAP, and ADP hold dominant share—while remaining **highly fragmented** across SMB and mid-market segments with regional, modular, and open-source challengers.
+
+## ☁️ SaaS / Hosted Core HRIS Platforms
 
 | Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -32,50 +48,60 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 | **[BambooHR](https://www.bamboohr.com/)** | SMB standard for core HR, employee records, workflows, time-off, and onboarding. | Core: $10/employee/month (Pro $17, Elite $25; ~$250/month flat floor for ≤25 employees). | 7-day free trial (no credit card, pre-loaded demo data, auto-expires; no permanent free tier). | ~$350M–$590M+ est. ARR (private, PE-backed) |
 | **[Namely](https://www.namely.com/)** | Mid-market HR and payroll platform (50–1,000 employees) with flexible contract tiers. | Namely Now: from $9/employee/month ($19–$26+ typical; ~$10K/yr min spend, 10–25% implementation fee). | No free tier or self-serve free trial; scheduled sales demo only. | ~$35M–$40M+ est. ARR pre-merger (acquired by Vensure/PrismHR) |
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source Core HRIS & HRMS Projects
 
-- **[Frappe HR](https://github.com/frappe/hrms)**  
-  **The most complete open-source HR and payroll platform with ERPNext integration.** **GPL-3.0**, Python/Frappe Framework [citation:2]. **100% open-source with no feature gates**—includes employee lifecycle, onboarding, leave, attendance, expense claims with multi-level approvals, **performance management**, and **automated payroll with salary structures and tax slabs** [citation:2]. **Mobile app** for field check-in and leave approvals. **Seamless ERPNext accounting integration**. **Best for growing teams (20–200 employees)** wanting HR and payroll unified with business operations on a single self-hosted platform.
+*(Sorted by GitHub stars, descending)*
 
-- **[Horilla HRMS](https://github.com/horilla/horilla-hr)**  
-  **The most genuinely free standalone open-source HRMS.** **LGPL-2.1**, Python/Django/PostgreSQL/SQLite [citation:2]. **End-to-end recruitment, biometric attendance, salary rules, leave tracking, and asset management** [citation:2]. **No paid tiers or feature gates**—completely free. **Docker deployment available**. **Best for organizations wanting a modern, fully free HRMS** without enterprise licensing or feature locks.
+- **[Odoo HR](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+  **Complete modular ERP suite with full HR capabilities.** **LGPL-3.0**, Python/PostgreSQL/JavaScript. Recruitment pipeline, employee directory, leaves, expenses, and appraisal workflows with tight integration to Odoo Accounting, Project, and CRM. Community edition lacks payroll and some advanced HR features (available in Odoo Enterprise).
 
-- **[Odoo HR](https://github.com/odoo/odoo)**  
-  **Complete modular ERP suite with full HR capabilities.** **LGPL-3.0**, Python/PostgreSQL/JavaScript [citation:2]. **Recruitment pipeline, employee directory, leaves, expenses, and appraisal workflows** [citation:2]. **Tight integration with Odoo Accounting, Project, and CRM**. **Trade-off**: Community edition lacks payroll and some advanced HR features—those require Odoo Enterprise. **Best for teams already on Odoo** wanting HR integrated with business operations.
+- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+  **The most complete open-source HR and payroll platform with ERPNext integration.** **GPL-3.0**, Python/Frappe Framework. 100% open-source with no feature gates—includes employee lifecycle, onboarding, leave, attendance, expense claims, performance management, automated payroll, and a mobile app.
 
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)**  
-  **Battle-tested, globally recognized open-source HR platform.** **GPL-2.0**, PHP/Symfony/MySQL [citation:2]. **Core employee records, time tracking, leave administration, and reporting** [citation:2]. **Free Starter edition** with core features; advanced features (recruitment, performance) are part of the paid Advanced tier. **Best for organizations wanting a proven, widely deployed HR foundation** without licensing fees for core functionality.
+- **[Ever Gauzy](https://github.com/ever-co/ever-gauzy)** [![GitHub stars](https://img.shields.io/github/stars/ever-co/ever-gauzy?style=social&color=white)](https://github.com/ever-co/ever-gauzy/stargazers)  
+  **Full-spectrum open-source business management platform.** **AGPL-3.0**, TypeScript/NestJS/Angular. Unifies HR, ATS applicant tracking, employee contracts, time tracking, and project budgeting in a modern self-hosted suite.
 
-- **[IceHrm](https://github.com/gicehrm/icehrm)**  
-  **Lightweight and straightforward self-hosted HR tool.** **Apache-2.0**, PHP/JavaScript/MySQL [citation:2]. **Employee directory, time card attendance, document management, and basic payroll** [citation:2]. **Best for small teams** wanting a simple core HR system without complexity.
+- **[Horilla HRMS](https://github.com/horilla/horilla-hr)** [![GitHub stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
+  **Genuinely free standalone open-source HRMS.** **LGPL-2.1**, Python/Django/PostgreSQL/SQLite. End-to-end recruitment, biometric attendance, salary rules, leave tracking, and asset management with Docker deployment and no paid feature gates.
 
-- **[Sentrifugo](https://github.com/sentrifugo/sentrifugo)**  
-  **Feature-rich free HRMS with deep configurability.** **GPL-3.0**, PHP/Zend Framework/MySQL [citation:2]. **Appraisal management, candidate background checks, exit interviews, time off, and leave policies** [citation:2]. **No paid tiers or feature gates**. **Best for cost-sensitive organizations** wanting a fully free HRMS with appraisal and exit management features.
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+  **Battle-tested, globally recognized open-source HR platform.** **GPL-2.0**, PHP/Symfony/MySQL. Core employee records, time tracking, leave administration, and reporting in the free Starter edition (advanced modules in paid tiers).
 
-### Additional Strong Open-Source Options
+- **[IceHrm](https://github.com/gamonoid/icehrm)** [![GitHub stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers)  
+  **Lightweight and straightforward self-hosted HR tool.** **Apache-2.0**, PHP/JavaScript/MySQL. Employee directory, time card attendance, document management, and basic payroll for small teams.
 
-- **Ever Gauzy** (AGPL-3.0) — **Full-spectrum business management platform** unifying HR, ATS applicant tracking, employee contracts, time tracking, and project budgeting [citation:2]. Best for organizations wanting HR within a broader business management suite.
-- **Wukong HRM** (Apache-2.0 / Commercial Dual) — **Enterprise-grade HR suite** featuring complete hiring lifecycle, candidate management, onboarding workflows, KPI reviews, and compensation [citation:2]. Best for enterprises wanting a feature-rich, dual-licensed HR platform.
-- **Headcount** (AGPL-3.0) — **Modern, minimalist headcount and employee directory** with self-service profiles, department org charts, and PTO management [citation:2]. Best for small teams wanting a clean, focused employee directory.
-- **iBizEHR** (MIT) — **Modular, model-driven HR platform** for enterprises needing 100% MIT-licensed code for local data sovereignty and custom UI generation [citation:2]. Best for organizations requiring fully permissive licensing.
-- **Urlaubsverwaltung** (Apache-2.0) — **Specialized self-hosted leave and absence management** handling vacation allowances, sick leave documentation, and overtime tracking [citation:2]. Best for teams needing focused absence management alongside a core HRIS.
+- **[MintHCM](https://github.com/MintHCM/MintHCM)** [![GitHub stars](https://img.shields.io/github/stars/MintHCM/MintHCM?style=social&color=white)](https://github.com/MintHCM/MintHCM/stargazers)  
+  **Open-source Human Capital Management system.** **GPL-3.0**, PHP/Angular. Covers recruitment, onboarding, employee records, time tracking, and analytics with a customizable modular architecture.
 
-**Frameworks for building custom systems**: Choose **Frappe HR** for a complete HR + payroll platform with ERPNext integration, **Horilla HRMS** for a genuinely free standalone HRMS, or **Odoo HR** for HR within a broader ERP. For lightweight needs, **IceHrm** or **Headcount** provide focused employee directory and attendance tracking.
+- **[Urlaubsverwaltung](https://github.com/urlaubsverwaltung/urlaubsverwaltung)** [![GitHub stars](https://img.shields.io/github/stars/urlaubsverwaltung/urlaubsverwaltung?style=social&color=white)](https://github.com/urlaubsverwaltung/urlaubsverwaltung/stargazers)  
+  **Specialized self-hosted leave and absence management.** **Apache-2.0**, Java/Spring Boot. Handles vacation allowances, sick leave documentation, and overtime tracking alongside a core HRIS.
 
-## How to Contribute
+- **[Sentrifugo](https://github.com/sentrifugo/sentrifugo)** [![GitHub stars](https://img.shields.io/github/stars/sentrifugo/sentrifugo?style=social&color=white)](https://github.com/sentrifugo/sentrifugo/stargazers)  
+  **Feature-rich free HRMS with deep configurability.** **GPL-3.0**, PHP/Zend Framework/MySQL. Appraisal management, candidate background checks, exit interviews, time off, and leave policies with no paid tiers.
+
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-4. Submit PR with a short explanation.
+4. Submit a PR with a short explanation.
 
-Star the repo if you find it useful!
-
-## Disclaimer
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - Core HRIS platforms handle sensitive employee PII including SSNs, bank details, and salary data; enforce encryption at rest and in transit, role-based access, and compliance with applicable employment and data protection regulations.
-- **Core HRIS is the system of record—data quality determines project success.** Industry surveys show **78% of HR and HRIS professionals believe data quality deteriorates when an HR system is poorly adopted** [citation:1]. **Interfaces between Core HR and payroll/ERP are a common failure point**—even same-vendor solutions do not simply plug in [citation:1]. **Commercial pricing varies dramatically**: BambooHR publishes **$10–$25/employee/month** [citation:3], Personio starts at **€7.60–€14/employee/month** [citation:8], and Workday is quote-only with **implementation costs often equaling or exceeding first-year subscription** [citation:7]. **Open-source options are genuinely functional**: Frappe HR is the most complete with payroll and ERPNext integration [citation:2], Horilla HRMS is fully free with no feature gates [citation:2], and OrangeHRM offers a proven free Starter edition [citation:2]. Validate whether you need a managed core HRIS (BambooHR, HiBob) or a self-hosted platform (Frappe HR, Horilla) before committing.
+- Validate whether you need a managed core HRIS (Workday, Deel HR, Rippling, Personio, HiBob, BambooHR) or a self-hosted open-source platform (Odoo HR, Frappe HR, Horilla HRMS) before committing.
+
+## ⭐ Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Core-HRIS&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Core-HRIS&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Core-HRIS**! If you found this curated list helpful:
+- ⭐ **Star** this repository
+- 🍴 **Fork** it to customize or contribute
+- 📢 **Share** it with your HR, People Ops, and engineering teams
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
 
 ---
 
