@@ -1,6 +1,6 @@
 # Awesome-Core-HRIS
 
-# Top Core HRIS Ecosystem
+## Top Core HRIS Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Employee System of Record, Core HR Administration & Self-Hosted HR Platforms*  
